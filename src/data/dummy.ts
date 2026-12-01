@@ -8,6 +8,8 @@ import {
   Fan,
   Sparkles,
   Construction,
+  Users,
+  Briefcase,
   type LucideIcon,
 } from 'lucide-react';
 
